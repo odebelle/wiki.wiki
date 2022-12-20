@@ -1,6 +1,6 @@
 Welcome to the wiki wiki!
 
-``` puml
+``` plantuml
     @startuml
         !theme cerulean-outline
         start
